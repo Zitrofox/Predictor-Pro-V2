@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+scikit-learn
+requests
+python-dotenv
+joblib
+numpy
+streamlit
+lxml
+beautifulsoup4
+sqlalchemy
+python-jose[cryptography]
+stripe
+diskcache
+python-multipart

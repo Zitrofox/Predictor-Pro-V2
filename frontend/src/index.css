@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=JetBrains+Mono:wght@700&display=swap');
+
+:root {
+  /* HSL Design Tokens */
+  --h: 230;
+  --bg: hsl(var(--h), 30%, 5%);
+  --surface: hsl(var(--h), 25%, 10%);
+  --surface-low: hsl(var(--h), 25%, 7%);
+  --accent: hsl(180, 100%, 50%);
+  --accent-glow: hsla(180, 100%, 50%, 0.3);
+  --success: hsl(150, 100%, 50%);
+  --danger: hsl(0, 100%, 65%);
+  --text-main: hsl(var(--h), 10%, 95%);
+  --text-dim: hsl(var(--h), 10%, 60%);
+  --border: hsla(var(--h), 10%, 100%, 0.08);
+  --glass: hsla(var(--h), 25%, 15%, 0.6);
+  
+  --font-main: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --shadow-premium: 0 10px 30px -10px rgba(0,0,0,0.5);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-main);
+  font-family: var(--font-main);
+  margin: 0;
+  overflow-x: hidden;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Glassmorphism Utility */
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-premium);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Animations Variables */
+.fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

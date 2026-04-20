@@ -1,0 +1,19 @@
+# Environments
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Application Specific
+data/cache/
+data/predictor.db
+
+# OS
+.DS_Store
+Thumbs.db
